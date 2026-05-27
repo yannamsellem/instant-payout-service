@@ -1,0 +1,11 @@
+# Build
+bin
+
+# Environment
+.envrc
+
+# local data
+data/*
+
+# Misc
+.DS_Store
