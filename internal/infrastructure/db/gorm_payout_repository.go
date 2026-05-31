@@ -36,7 +36,7 @@ func (r *gormPayoutRepository) Read(ctx context.Context, claimId string) (*domai
 }
 
 func (r *gormPayoutRepository) UpdateStatus(ctx context.Context, claimId string, status domain.PayoutStatus) error {
-	err := r.db.WithContext(ctx).Model(&domain.Payout{}).
+	err := r.db.WithContext(ctx).Model(&PayoutModel{}).
 		Where("claim_id = ?", claimId).
 		Update("status", status).Error
 	if err != nil {
